@@ -1,0 +1,14 @@
+<h2>Admin Panel</h2>
+
+<form method="post" enctype="multipart/form-data">
+  <input name="title" placeholder="Movie Title" required>
+  <input type="file" name="movie" required>
+  <button>Add Movie</button>
+</form>
+
+<hr>
+
+{% for m in movies %}
+<p>{{m[1]}} 
+<a href="/delete/{{m[0]}}">Delete</a></p>
+{% endfor %}

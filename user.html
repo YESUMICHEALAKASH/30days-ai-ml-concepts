@@ -1,0 +1,15 @@
+<h2>User Panel</h2>
+
+{% for m in movies %}
+<h3>{{m[1]}}</h3>
+
+<video width="400" controls>
+  <source src="/static/movies/{{m[2]}}" type="video/mp4">
+</video>
+
+<br>
+<a href="/download/{{m[2]}}">
+<button>Download</button>
+</a>
+<hr>
+{% endfor %}

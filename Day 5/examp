@@ -1,0 +1,24 @@
+import pandas as pd
+import numpy as np
+
+# Load the CSV file
+df = pd.read_csv("Student_Mark.csv")
+
+# Display the original data
+print("Original DataFrame:\n", df)
+
+# Convert 'Math' column to NumPy array
+math_scores = df['Math'].values
+
+# Calculate statistics using NumPy
+mean_math = np.mean(math_scores)
+median_math = np.median(math_scores)
+variance_math = np.var(math_scores)
+std_dev_math = np.std(math_scores)
+
+# Print the results
+print("\nStatistics for Math scores using NumPy:")
+print("Mean:", mean_math)
+print("Median:", median_math)
+print("Variance:", variance_math)
+print("Standard Deviation:", std_dev_math)
